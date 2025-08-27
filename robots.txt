@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://oO45INHjE.app-preview.com/sitemap.xml

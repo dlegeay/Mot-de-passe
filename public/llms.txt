@@ -1,0 +1,8 @@
+## Pages
+- [- mot-de-passe.xyz](/legalnotice): Consultez les mentions légales de notre application de génération de mots de passe.
+- [- SecureGen](/biometrickeys): Découvrez la sécurité renforcée avec les clés USB biométriques FIDO2.
+- [- SecureGen](/dataleaks): Vérifiez si votre email ou domaine a été compromis dans une fuite de données, en toute confidentialité.
+- [- SecureGen](/quantumgenerator): Générez des mots de passe et phrases de passe ultra-sécurisés, conçus pour résister aux futures attaques quantiques. Estimez la sécurité post-quantique (PQ).
+- [Comment sont faits les calculs - mot-de-passe.xyz](/calculations): Découvrez les méthodes de calcul de l
+- [Documentation API - mot-de-passe.xyz](/apidocs): Documentation technique de l
+- [Générateur de Mot de Passe Classique - mot-de-passe.xyz](/classicgenerator): Créez des mots de passe sécurisés, personnalisés et même prononçables avec notre générateur classique.
